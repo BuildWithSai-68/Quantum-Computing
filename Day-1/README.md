@@ -5,7 +5,7 @@ Today I started learning the fundamentals of Quantum Computing—how it differs 
 An actual superconducting quantum computer looks like a golden chandelier hanging inside a large white cylindrical tank. Most of this structure is an extreme cooling system designed to keep the quantum chip near absolute zero (-273.13°C), protecting qubits from heat and external interference.
 
 Actual Quantum Computer
-
+![Actual Quantum Computer](Quantum_Computer.jpeg)
 Main Parts Visible:
 
 Dilution Refrigerator (The Gold Chandelier): Multi-layered gold-plated copper plates and supports that cool the system down in stages.
@@ -16,7 +16,7 @@ Outer Cryogenic Shield: The cylindrical casing that encloses the chandelier to b
 The IBM Quantum Platform is a cloud workspace where users can design quantum circuits visually or with code and run them on simulators or real IBM quantum hardware.
 
 IBM Quantum Platform
-
+![IBM Quantum Platform](IBM_Quantum_Platform.jpeg)
 Key Sections Explored:
 
 Circuit Composer (Where Circuits Are Built): A drag-and-drop visual grid with horizontal lines representing qubits (q[0], q[1], etc.) and classical bits (c).
