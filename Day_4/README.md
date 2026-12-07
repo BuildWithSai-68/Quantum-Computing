@@ -6,7 +6,7 @@ This repository demonstrates basic single-qubit manipulation, state preparation,
 
 ## 1. Arbitrary Qubit Rotation (`RY` and `RZ` Gates)
 
-![Arbitrary Qubit Rotation](image1.png)
+![Arbitrary Qubit Rotation](Program%20on%20Bloch%20Sphere%20Rotation.png)
 
 ### Overview
 In this circuit, a single qubit initialized in the ground state $|0\rangle$ undergoes continuous rotational transformations around the Y and Z axes of the Bloch sphere before being measured.
@@ -34,7 +34,7 @@ c = measure q;
 
 ## 2. Basis States & Superposition Preparation (`X`, `H`, and `S` Gates)
 
-![Basis States and Superposition](image2.png)
+![Basis States and Superposition](Program%20on%20Superposition.png)
 
 ### Overview
 This experiment demonstrates how standard Clifford gates are combined to prepare fundamental single-qubit states on the Bloch sphere—including computational basis states ($|0\rangle, |1\rangle$), superposition states ($|+\rangle, |-\rangle$), and circular/phase states ($|i\rangle$).
@@ -53,4 +53,3 @@ This experiment demonstrates how standard Clifford gates are combined to prepare
 ## Tools Used
 * **Platform:** IBM Quantum Composer
 * **Language:** OpenQASM 3.0
-
