@@ -34,7 +34,7 @@ Welcome to **Day 3** of the **Quantum-Computing** repository! Today's focus is o
 # ⚛️ FSI On-Campus Internship: Quantum Computing Program
 ### 📅 Day 3: Fundamentals of Quantum Physics — *How to Create a Qubit from an Atom?*
 
-![Day 3 Infographic](./YOUR_IMAGE_FILENAME.png)
+![Day 3 Infographic](./How to create qubit from an atom.png)
 *(Note: Replace `YOUR_IMAGE_FILENAME.png` with the actual filename of the image you upload to your repository.)*
 
 ---
