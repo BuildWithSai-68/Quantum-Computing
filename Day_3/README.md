@@ -31,52 +31,52 @@ Welcome to **Day 3** of the **Quantum-Computing** repository! Today's focus is o
 | :---: | :---: | :---: |
 | ![Part 1](./Quantum_Game_for_better_Understanding-1.png) | ![Part 2](./Quantum_Game_for_better_Understanding-2.png) | ![Part 3](./Quantum_Game_for_better_Understanding-3.png) |
 
-# ⚛️ FSI On-Campus Internship: Quantum Computing Program
-### 📅 Day 3: Building the Quantum Future — *How to Create a Qubit from an Atom?*
+# ⚛️ FSI | On-Campus Internship — Quantum Computing Program
+### 📅 Day 3: Building the Quantum Future... — *How to Create a Qubit from an Atom?*
 > *Turning a tiny atom into a powerful quantum bit!*
 
-<img src="How to create qubit from an atom.png" alt="How to create qubit from an atom" width="100%" />
+<img src="./Creating a Qubit from an Atom.png" alt="Creating a Qubit from an Atom" width="100%" />
 
 ---
 
-## 🛠️ 6-Step Process: Turning an Atom into a Qubit
+## 🛠️ Step-by-Step Process
 
-1. **Atom Selection**
-   * Choose a suitable atom with well-defined energy levels, such as **Rubidium ($\text{Rb}$)**.
+### 1️⃣ Atom Selection
+* Choose a suitable atom, e.g., **Rubidium ($\text{Rb}$)**.
+* It has well-defined energy levels.
 
-2. **Laser Cooling**
-   * Use laser light to cool the atom's temperature to near absolute zero.
-   * This minimizes random thermal motion and stabilizes the atom.
+### 2️⃣ Laser Cooling
+* Use laser light to reduce the atom's temperature to near absolute zero.
+* This minimizes random motion.
 
-3. **Atom Trapping**
-   * Trap the cooled atom using **optical tweezers** or **magnetic fields**.
-   * Hold the atom in a fixed, stable position for precise manipulation.
+### 3️⃣ Atom Trapping
+* Trap the cooled atom using **optical tweezers** or **magnetic fields**.
+* Keep the atom in a stable position.
 
-4. **Select Two Quantum States**
-   * Isolate two distinct energy levels to represent binary information:
-     * **$|0\rangle$** : Ground state
-     * **$|1\rangle$** : Excited state
+### 4️⃣ Select Two Quantum States
+* Choose two energy levels:
+  * **$|0\rangle$** : Ground state
+  * **$|1\rangle$** : Excited state
 
-5. **Quantum State Control**
-   * Apply precise laser or microwave pulses to manipulate the qubit.
-   * Place the atom into a **quantum superposition**:
-     $$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$$
+### 5️⃣ Quantum State Control
+* Apply precise laser or microwave pulses to manipulate the qubit.
+* Create superposition:
+  $$|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$$
 
-6. **Quantum Measurement**
-   * Detect the atom's final state using **fluorescence** or other state-dependent methods.
-   * Collapse the quantum state to read out a classical result: **`0`** or **`1`**.
-
----
-
-## 🔬 Different Qubit Technologies
-
-* **Trapped-Ion Qubits:** Uses charged atoms confined with electromagnetic fields.
-* **Neutral-Atom Qubits:** Uses uncharged atoms arranged in arrays with laser tweezers.
-* **Superconducting Qubits:** Uses solid-state electrical circuits cooled to cryogenic temperatures.
+### 6️⃣ Quantum Measurement
+* Detect the atom's state using **fluorescence** or state-dependent methods.
+* Get the result: **`0`** or **`1`**.
 
 ---
 
-## 🚀 Real-World Applications
+## ⭐ Different Qubit Technologies
+* **Trapped-Ion Qubits**
+* **Neutral-Atom Qubits**
+* **Superconducting Qubits**
+
+---
+
+## 🚀 Applications
 * ✅ **Quantum Computing**
 * ✅ **Quantum Cryptography**
 * ✅ **Quantum Simulation**
@@ -86,16 +86,12 @@ Welcome to **Day 3** of the **Quantum-Computing** repository! Today's focus is o
 
 ## 💡 Key Takeaway
 > *"A small atom... A big step towards the Quantum Future!"*  
-> An atom can serve as a physical qubit by utilizing two carefully selected quantum states. With precise control, we can manipulate and measure these states to perform quantum computations.
+> An atom can serve as a qubit by using two carefully selected quantum states. With precise control, we can manipulate and measure these states to perform quantum computations.
 
 ---
 
-## 🙏 Acknowledgments
-* **Institution:** GMR Institute of Technology (GMRIT), GMR Nagar, Rajam, Srikakulam Dt. – 532127 (CC-34)
-* **Program Partner:** TekWorks
-* **Trainer:** Special thanks to **Suhel Shaik** for continuous guidance, support, and valuable insights.
+## 🤝 Acknowledgments
+A heartfelt thanks to **GMR Institute of Technology (GMRIT)**, GMR Nagar, Rajam, Srikakulam Dt. – 532127 (CC-34) and **TekWorks** for this wonderful opportunity.  
+Special thanks to trainer **Suhel Shaik** for continuous guidance, support, and valuable insights.
 
 `#GMRITDU` `#Tekworks` `#QuantumComputing` `#FSIInternship`
-
-
-
