@@ -66,37 +66,3 @@ By exploring the materials and circuits in this module, the goal is to understan
 ## 📌 Next Steps
 * Explore quantum algorithms utilizing these gates (e.g., Deutsch–Jozsa, Grover's Search, and Quantum Teleportation).
 * Implement these circuits programmatically using **Qiskit** in Python.
-
-# ⚛️ Day 5: Quantum Gates & Circuits
-
-Welcome to the **Day 5** module of my quantum computing journey! This repository contains study materials, reference guides, and practical quantum circuit implementations built using OpenQASM (via IBM Quantum Composer).
-
----
-
-## 📂 Repository Contents
-
-### 📚 Study Material & References
-* **`Module5_Quantum_Gates_and_Circuits.pdf`** – Comprehensive notes covering fundamental quantum logic gates, multi-qubit operations, and circuit design principles.
-* **`Quick Reference of Gates.png`** – A visual cheat sheet summarizing common single-qubit and multi-qubit quantum gates.
-
-### 💻 Quantum Circuits (`.qasm`)
-* **`composer-Single Qubit Gate.qasm`** – Basic manipulation of individual qubit states (e.g., Pauli-X, Y, Z, and Hadamard gates).
-* **`composer-Superposition circuits.qasm`** – Creating equal superposition states using Hadamard ($H$) gates.
-* **`composer-CNOT Operation.qasm`** & **`composer-CNOT Operation (1).qasm`** – Demonstrations of Controlled-NOT (CNOT) gates and conditional qubit flipping.
-* **`composer-ControlledOperations.qasm`** – Implementation of multi-qubit controlled gate operations.
-* **`composer-Bell Circuit.qasm`** – Generating maximally entangled two-qubit Bell states.
-* **`composer-GHZ States(or)Circuit.qasm`** – Constructing multi-qubit entangled Greenberger–Horne–Zeilinger (GHZ) states.
-* **`composer-Circuit Depth and Gates.qasm`** – Exploring circuit optimization, gate counts, and circuit depth analysis.
-
----
-
-## 🛠️ Tools & Technologies Used
-* **IBM Quantum Composer** – Visual circuit design and simulation.
-* **OpenQASM** – Quantum Assembly Language for describing quantum circuits.
-
----
-
-## 🚀 How to Run These Circuits
-1. Download any of the `.qasm` files from this folder.
-2. Open [IBM Quantum Composer](https://ibm.com).
-3. Switch to the **OpenQASM** code editor view and paste the contents of the file (or import the file directly) to visualize the circuit and run simulations.
