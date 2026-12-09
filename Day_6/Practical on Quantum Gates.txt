@@ -1,0 +1,251 @@
+Practical on quantum gates
+## Single qubit gates
+
+1.Create 1 qubit and apply on gate. Predict what you will measure
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[4] c;
+x q[0];
+c=measure q;
+
+2.Turn a qubit that starts at 0 into a certain 1
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[4] c;
+x q[0];
+c=measure q;
+
+## steps involved
+1... Declare 1 qubit q and classical bit 1 c.
+2... x on q[0]; flips 0 to 1.
+3... Measure all qubits: c=measure q.
+4... Read Probabilities, state vector and Q-sphere.
+
+3.Apply Z gate to |0>. Does the measurement change.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+z q[0];
+c=measure q;
+
+4.Prepare |1> and then apply z.What happens to the probabilities
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+x q[0];
+z q[0];
+c=measure q;
+
+5.Build a fair quantum coin:50% 0 and 50% 1
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+
+6.Apply y to |0>.How is different form x..?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+y q[0];
+
+7.Apply h twice .Predict the result and explain why?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+h q[0];
+c=measure q;
+
+8.Show that z can change the result when it sits between 2 h gates?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+z q[0];
+h q[0];
+c=measure q;
+
+9.Put S between 2 h gates .What probabilities do you expect?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+s q[0];
+h q[0];
+c=measure q;
+
+10.Put T between 2 h gates.Why are their probabilities not 50/50?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+t q[0];
+h q[0];
+//c=measure q;
+
+11.Make a qubit that gives 0 with 75% and 1 with 25%?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+h q[0];
+t q[0];
+h q[0];
+t q[0];
+h q[0];
+//c=measure q;
+
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+//ry(teta) tilts the qubit by any angle
+ry(pi/3) q[0];
+//c=measure q;
+
+12.create an equal blend using rotational gates?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+ry(pi/2) q[0];
+//c=measure q;
+
+13.Flip a qubit using the rotational gate?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+ry(pi) q[0];
+//c=measure q;
+
+14.Apply rx(pi/2) to |0> what do you measure and what changes in the state?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+rx(pi/2) q[0];
+//c=measure q;
+
+15.Apply rz to |0>,Show that the probabilities do not change?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[1] q;
+bit[1] c;
+//rz turns around the vertical axis
+rz(pi/2) q[0];
+//c=measure q;
+
+16.Make two independent fair coins?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+h q[0];
+h q[1];
+//c=measure q;
+
+17.Set the control to 1 and apply cnot the tell me what is the target?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+x q[0];
+//c=measure q;
+cx q[0], q[1];
+//cnot flips the target when the control is 1
+//control is q0 and target is q1
+
+18.Apply cnot with the control left at 0.what is the target?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+cx q[0], q[1];
+
+19.Move the one from qubit 0 to qubit 1?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+x q[0];
+swap q[0], q[1];
+
+20.Apply CZ to |1>. I the phase visible in the probabilities?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+x q[0];
+x q[1];
+cz q[0],q[1];
+
+21.Create a bell state (|00> + ||11>)/sqrt2.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+h q[0];
+cx q[0],q[1];
+
+
+22.Create a bell state (|00> - ||11>)/sqrt2.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+x q[0];
+h q[0];
+cx q[0],q[1];
+
+23.Create a bell pair and un-entangle it back to |00>
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[1] c;
+//c=measure q;
+h q[0];
+cx q[0], q[1];
+cx q[0], q[1];
+h q[0];
+
+24.Entangle 3 qubits so they are all 0 or all 1?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[1] c;
+//c=measure q;
+h q[0];
+cx q[0], q[1];
+cx q[0],q[2];
+
+25.Uniform superpostion of 3 qubits?
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[1] c;
+//c=measure q;
+h q[0];
+h q[1];
+h q[2];
+
+
+
+
+
+
