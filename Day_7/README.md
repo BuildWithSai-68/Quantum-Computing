@@ -1,3 +1,28 @@
+## Quantum Algorithms Overview
+
+This section outlines the core quantum algorithms featured in the poster, covering foundational oracle-based methods, search and factoring algorithms, and near-term hybrid approaches.
+
+![Quantum Algorithms Poster](./poster-filename.png)
+*(Replace `./poster-filename.png` with the actual path/filename of your poster image)*
+
+### Algorithms Summary
+
+| Algorithm | Category | Main Purpose | Key Quantum Advantage |
+| :--- | :--- | :--- | :--- |
+| **Deutsch–Jozsa** | Query / Oracle | Identifies whether a black-box function is constant or balanced | Solves in 1 query instead of $2^{n-1} + 1$ classical queries |
+| **Bernstein–Vazirani** | Query / Oracle | Finds a hidden binary string encoded in a function | Recovers an $n$-bit string in 1 query vs. $n$ classical queries |
+| **Grover's Search** | Amplitude Amplification | Searches an unsorted database for a marked item | Quadratic speedup ($O(\sqrt{N})$ vs. $O(N)$ classical search) |
+| **Simon's Algorithm** | Period Finding | Identifies a hidden XOR period ($s$) of a 2-to-1 function | Exponential speedup over classical probabilistic algorithms |
+| **Shor's Algorithm** | Number Theory / Period Finding | Factors large composite integers into primes | Exponential speedup over known classical factoring methods |
+| **VQE** *(Variational Quantum Eigensolver)* | Hybrid Quantum-Classical | Finds the approximate ground-state energy of a molecule or system | Optimized for noisy intermediate-scale quantum (NISQ) devices |
+| **QAOA** *(Quantum Approximate Optimization Algorithm)* | Hybrid Quantum-Classical | Solves combinatorial optimization problems | Approximates optimal solutions on near-term quantum hardware |
+
+### Key Takeaways
+
+* **Oracle-Based Algorithms (`Deutsch–Jozsa`, `Bernstein–Vazirani`, `Simon's`):** Use superposition and quantum interference to extract global function properties with exponentially or polynomially fewer queries than classical logic.
+* **Search & Factorization (`Grover's`, `Shor's`):** Demonstrate major theoretical speedups for unstructured search and integer factorization (via Quantum Fourier Transform).
+* **Hybrid NISQ Algorithms (`VQE`, `QAOA`):** Combine parameterized quantum circuits with classical optimization loops to solve chemistry and combinatorial problems on current quantum hardware.
+
 # ⚛️ Quantum Computing Circuits in OpenQASM 3.0
 
 A curated collection of **20 fundamental quantum computing experiments** written in **OpenQASM 3.0** (`stdgates.inc`). These circuits demonstrate core quantum mechanics concepts—including superposition, entanglement, phase manipulation, multi-qubit controlled operations, and quantum interference—designed for execution on simulators or real quantum hardware (such as the IBM Quantum Platform).
