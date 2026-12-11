@@ -1,0 +1,194 @@
+1.You are designing a quantum coin-toss system using two qubits. Apply a Hadamard gate to both qubits to create equal superposition.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+h q[1];
+c = measure q;
+
+2.A quantum computer needs to prepare the state where the first qubit is |1⟩ and the second qubit is |0⟩.Apply an X gate to the first qubit and leave the second qubit unchanged
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+c = measure q;
+
+3.Two quantum particles need to share information through an entangled state. Create a Bell state using two qubits with Hadamard and CNOT gates.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+cx q[0], q[1];
+c = measure q;
+
+4.A sender wants to prepare two qubits in the |11⟩ state. Write a quantum circuit using Pauli-X gates.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+x q[1];
+c = measure q;
+
+5.A quantum system should flip the target qubit only when the control qubit is |1⟩. Implement this using a CNOT gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+cx q[0], q[1];
+c = measure q;
+
+6.Two quantum registers need to exchange their quantum states. Write a program using the SWAP gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+swap q[0], q[1];
+c = measure q;
+
+7.A quantum system needs to change the phase of the |1⟩ state without changing its measurement probability. Create superposition and apply a Z gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+h q[1];
+z q[1];
+c = measure q;
+
+8.A quantum researcher wants to rotate the first qubit around the X-axis by 90 degrees and the second qubit around the Y-axis by 180 degrees. Implement this using RX and RY gates.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+rx(pi/2) q[0];
+ry(pi) q[1];
+c = measure q;
+
+9.A quantum system creates superposition and then applies another Hadamard gate to demonstrate quantum interference. Write a two-qubit circuit.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+h q[0];
+h q[1];
+c = measure q;
+
+10.A quantum communication system needs to connect three qubits into a GHZ entangled state. Implement the circuit using Hadamard and CNOT gates.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+cx q[0], q[1];
+cx q[0], q[2];
+c = measure q;
+
+11.A quantum processor must rotate the target qubit around the Y-axis only when the control qubit is |1⟩. Implement this using a controlled-RY gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+x q[0];
+cry(pi/2) q[0], q[1];
+c = measure q;
+
+12.A quantum system needs to prepare the binary state 101 using three qubits. Write a program to achieve this state.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+x q[0];
+x q[2];
+c = measure q;
+
+13.A quantum processor needs to apply a phase change only when both qubits are in the |1⟩ state. Implement this using a controlled-Z gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+h q[1];
+cz q[0], q[1];
+c = measure q;
+
+14.A quantum computing system uses two control qubits to control one target qubit. The target should flip only when both control qubits are |1⟩. Implement a Toffoli gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+x q[0];
+x q[1];
+ccx q[0], q[1], q[2];
+c = measure q;
+
+15.A researcher wants to create a four-qubit entangled system for quantum communication. Prepare a four-qubit GHZ state.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[4] q;
+bit[4] c;
+h q[0];
+cx q[0], q[1];
+cx q[0], q[2];
+cx q[0], q[3];
+c = measure q;
+
+16.A quantum processor needs to reverse the initial state of three qubits from |000⟩ to |111⟩. Write a program using Pauli-X gates.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+x q[0];
+x q[1];
+x q[2];
+c = measure q;
+
+17.A quantum researcher wants to combine superposition and entanglement. Apply H to the first qubit, X to the second qubit, H to both qubits, CNOT from the first to the second, and finally H to the first qubit.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+x q[1];
+h q[1];
+cx q[0], q[1];
+h q[0];
+c = measure q;
+
+18.A quantum communication system needs to create superposition between two qubits and apply a controlled phase flip when both qubits are in the |1⟩ state.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+h q[1];
+cz q[0], q[1];
+c = measure q;
+
+19.A researcher wants to create an entangled two-qubit state using a controlled-Z gate.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[2] q;
+bit[2] c;
+h q[0];
+cz q[0], q[1];
+h q[1];
+c = measure q;
+
+20.A quantum processor needs to create superposition in three qubits and apply controlled phase operations between the first-second and second-third qubits.
+OPENQASM 3.0;
+include "stdgates.inc";
+qubit[3] q;
+bit[3] c;
+h q[0];
+h q[1];
+h q[2];
+cz q[0], q[1];
+cz q[1], q[2];
+c = measure q;
