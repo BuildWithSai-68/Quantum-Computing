@@ -2,9 +2,6 @@
 
 This section outlines the core quantum algorithms featured in the poster, covering foundational oracle-based methods, search and factoring algorithms, and near-term hybrid approaches.
 
-![Quantum Algorithms Poster](./poster-filename.png)
-*(Replace `./poster-filename.png` with the actual path/filename of your poster image)*
-
 ### Algorithms Summary
 
 | Algorithm | Category | Main Purpose | Key Quantum Advantage |
